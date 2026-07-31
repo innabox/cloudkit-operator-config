@@ -4,7 +4,7 @@ metadata:
   name: fulfillment-service
 rules:
   - apiGroups:
-      - cloudkit.openshift.io
+      - osac.openshift.io
     resources:
       - clusterorders
     verbs:
@@ -43,4 +43,4 @@ roleRef:
 subjects:
   - kind: ServiceAccount
     name: fulfillment-service
-    namespace: cloudkit-operator-system
+    namespace: osac-operator-system
